@@ -19,3 +19,23 @@ The app bundle is generated at:
 ```text
 build/Codex Usage Monitor.app
 ```
+
+## Background Launch
+
+Start the app automatically when Codex is running:
+
+```bash
+./scripts/install_launch_agent.sh
+```
+
+Start the app at every login:
+
+```bash
+./scripts/install_launch_agent.sh --mode always
+```
+
+Remove the LaunchAgent:
+
+```bash
+./scripts/uninstall_launch_agent.sh
+```

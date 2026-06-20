@@ -8,4 +8,4 @@ if [[ ! -d "$APP_PATH" ]]; then
   "$ROOT_DIR/scripts/build_app.sh" >/dev/null
 fi
 
-open "$APP_PATH"
+open -gj "$APP_PATH"

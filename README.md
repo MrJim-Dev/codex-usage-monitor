@@ -46,6 +46,36 @@ The built app appears at:
 macos-menu-bar/build/Codex Usage Monitor.app
 ```
 
+## Run In The Background
+
+Codex Usage Monitor is a menu bar app, so it can run quietly in the background after login.
+
+Install the recommended Codex-triggered LaunchAgent:
+
+```bash
+cd codex-usage-monitor/macos-menu-bar
+./scripts/install_launch_agent.sh
+```
+
+Default behavior:
+
+- Starts after macOS login.
+- Checks every 30 seconds.
+- Opens Codex Usage Monitor when the Codex app is running.
+- Avoids reopening the monitor when you are not using Codex.
+
+If you want it to start at every login regardless of whether Codex is open:
+
+```bash
+./scripts/install_launch_agent.sh --mode always
+```
+
+Uninstall background launch:
+
+```bash
+./scripts/uninstall_launch_agent.sh
+```
+
 ## How It Works
 
 Codex Usage Monitor combines two data sources:
